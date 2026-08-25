@@ -16,9 +16,18 @@
 
 | 버전 | 브랜치 | 게시 | 주요 변경 | 조작키 |
 |---|---|---|---|---|
-| **v1.2** | `deploy/web-demo-v1.2` | **현재** | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
+| **v1.3** | `deploy/web-demo-v1.3` | **현재** | 소스 main 반영 — 물의 방 XR 조작 복구·효과음 연결, 봉인 문 표현 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.3/README.md) |
+| v1.2 | `deploy/web-demo-v1.2` | 이전 | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
 | v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
 | v1.0 | `deploy/web-demo-v1.0` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.0/README.md) |
+
+### v1.3
+
+소스 저장소 `main`의 최신 수정을 반영했다. 웹 데모 자체의 변경은 없고, 게임 쪽 수정이 들어왔다.
+
+- **물의 방 XR 조작 복구** — 손이 월드에 고정되던 문제, 걷고 나면 머리가 트래킹 공간에서 밀려나던 문제. 물의 방만 자기 마우스 룩으로 리그 회전을 매 프레임 덮어쓰고 있었다.
+- **물의 방 효과음·2막 대사 음성 연결**, 스폰 정렬 보정
+- **봉인된 원소 문 표현** — 테두리만 어둡게, 가운데 포탈은 열릴 때만
 
 ### v1.2
 
