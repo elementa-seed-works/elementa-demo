@@ -16,8 +16,15 @@
 
 | 버전 | 브랜치 | 게시 | 주요 변경 | 조작키 |
 |---|---|---|---|---|
-| **v1.1** | `deploy/web-demo-v1.1` | **현재** | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
+| **v1.2** | `deploy/web-demo-v1.2` | **현재** | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
+| v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
 | v1.0 | `deploy/web-demo` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | — |
+
+### v1.2
+
+- **시네마틱 배속 수정** — 프롤로그가 소리까지 배속으로 흐르다 정상으로 돌아오는 문제. 재생기가 엔진 시계를 따라가는 설정이라, 시작 직후 20초 넘는 로딩 정체 동안 시계만 앞서 흐른 뒤 그 차이를 몰아서 소화하고 있었다. 오디오(DSP) 시계 기준으로 바꾸고 따라잡기용 프레임 건너뛰기를 껐다.
+- **브라우저 캐싱** — 데이터 조각을 Cache Storage에 담는다. 두 번째 접속부터는 400 MB를 다시 받지 않는다. 캐시 이름에 데이터 해시를 넣어, 새 버전을 올리면 자동으로 다시 받고 옛 캐시는 지운다. 유니티 wasm(14 MB)도 캐시하도록 로더 설정을 덮었다.
+- **시작 게이트** — 로딩이 끝나면 "클릭해서 시작" 화면이 뜬다. 브라우저 자동재생 정책상 클릭 전에는 소리가 나지 않아, 그동안은 아무 안내 없이 멈춘 것처럼 보였다.
 
 ### v1.1
 
