@@ -16,10 +16,25 @@
 
 | 버전 | 브랜치 | 게시 | 주요 변경 | 조작키 |
 |---|---|---|---|---|
-| **v1.3** | `deploy/web-demo-v1.3` | **현재** | 소스 main 반영 — 물의 방 XR 조작 복구·효과음 연결, 봉인 문 표현 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.3/README.md) |
+| **v1.4** | `deploy/web-demo-v1.4` | **현재** | 웹 전용 렌더 부하 조정 — MSAA 끔, 그림자 맵 1024, 렌더 스케일 0.8 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.4/README.md) |
+| v1.3 | `deploy/web-demo-v1.3` | 이전 | 소스 main 반영 — 물의 방 XR 조작 복구·효과음 연결, 봉인 문 표현 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.3/README.md) |
 | v1.2 | `deploy/web-demo-v1.2` | 이전 | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
 | v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
 | v1.0 | `deploy/web-demo-v1.0` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.0/README.md) |
+
+### v1.4
+
+브라우저에서 버벅이는 것을 줄이려고 렌더 부하를 낮췄다. **웹에서만** 적용되고 헤드셋 빌드는 그대로다.
+
+| 값 | 원래 | 웹 |
+|---|---|---|
+| MSAA | 4x | 끔 |
+| 그림자 맵 | 4096 | 1024 |
+| 렌더 스케일 | 1.0 | 0.8 |
+
+렌더 스케일 0.8이 가장 크다 — 그리는 픽셀이 36% 줄어든다. 대신 화면이 조금 부드러워 보인다.
+
+드로우콜 부하는 그대로다. 중앙홀 기준 보이는 렌더러가 2,400개를 넘는데, 이건 해상도를 낮춰도 줄지 않는다.
 
 ### v1.3
 
