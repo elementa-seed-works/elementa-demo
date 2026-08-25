@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | **v1.2** | `deploy/web-demo-v1.2` | **현재** | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
 | v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
-| v1.0 | `deploy/web-demo` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | — |
+| v1.0 | `deploy/web-demo-v1.0` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.0/README.md) |
 
 ### v1.2
 
