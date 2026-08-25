@@ -1,0 +1,12 @@
+{
+  "dataFile": "WebGL.data.unityweb",
+  "parts": [
+    "WebGL.data.unityweb.part0",
+    "WebGL.data.unityweb.part1",
+    "WebGL.data.unityweb.part2",
+    "WebGL.data.unityweb.part3",
+    "WebGL.data.unityweb.part4"
+  ],
+  "totalSize": 411638850,
+  "sha256": "98a8e1dcaca9b0075b3cbd8c5755d5eb98aed2a971b5847e1ce87380e0bf58ca"
+}
