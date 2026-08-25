@@ -16,11 +16,26 @@
 
 | 버전 | 브랜치 | 게시 | 주요 변경 | 조작키 |
 |---|---|---|---|---|
-| **v1.4** | `deploy/web-demo-v1.4` | **현재** | 웹 전용 렌더 부하 조정 — MSAA 끔, 그림자 맵 1024, 렌더 스케일 0.8 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.4/README.md) |
+| **v1.5** | `deploy/web-demo-v1.5` | **현재** | 드로우콜 최적화(GPU 인스턴싱·정적 배칭), 물 시네마틱 웹 경로 수정 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.5/README.md) |
+| v1.4 | `deploy/web-demo-v1.4` | 이전 | 웹 전용 렌더 부하 조정 — MSAA 끔, 그림자 맵 1024, 렌더 스케일 0.8 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.4/README.md) |
 | v1.3 | `deploy/web-demo-v1.3` | 이전 | 소스 main 반영 — 물의 방 XR 조작 복구·효과음 연결, 봉인 문 표현 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.3/README.md) |
 | v1.2 | `deploy/web-demo-v1.2` | 이전 | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
 | v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
 | v1.0 | `deploy/web-demo-v1.0` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.0/README.md) |
+
+### v1.5
+
+**드로우콜 최적화** — 같은 그림을 더 적은 명령으로 그리게 만든다. 화질은 그대로다.
+
+- 메시 사용 횟수를 세어 8회 이상 반복되면 GPU 인스턴싱, 그 미만이면 정적 배칭
+- 씬 4개에 인스턴싱 7,481개 · 정적 배칭 213개 적용
+- 중앙홀 담쟁이가 유니티 기본 도형(Quad 1,133개·Cylinder 1,043개) 반복이라, 정적 배칭 대신 인스턴싱을 골랐다 — 배칭하면 같은 메시를 그 수만큼 복제해 담아 메모리만 불어난다
+
+**시네마틱 웹 경로 수정**
+
+- 물 시네마틱이 조용히 건너뛰어지던 문제 — `File.Exists`가 http URL에서 항상 거짓이라 웹에서만 재생이 빠졌다
+- 방 클리어 래치를 씬 진입마다 초기화 — 물 다음 방에서 영상과 중앙홀 복귀가 함께 잘렸다
+- 영상 준비 상한을 분리(웹 20초, 그 밖 8초)
 
 ### v1.4
 
