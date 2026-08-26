@@ -1,0 +1,6 @@
+# GitHub Pages는 LFS 객체를 내용이 아니라 포인터 텍스트로 서빙한다.
+# 이 저장소는 Pages 배포 전용이므로 무엇도 LFS로 보내지 않는다.
+* -filter -diff -merge
+*.unityweb binary
+*.wasm binary
+*.mp4 binary
