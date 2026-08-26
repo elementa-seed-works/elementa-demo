@@ -16,12 +16,22 @@
 
 | 버전 | 브랜치 | 게시 | 주요 변경 | 조작키 |
 |---|---|---|---|---|
-| **v1.5** | `deploy/web-demo-v1.5` | **현재** | 드로우콜 최적화(GPU 인스턴싱·정적 배칭), 물 시네마틱 웹 경로 수정 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.5/README.md) |
+| **v1.6** | `deploy/web-demo-v1.6` | **현재** | 소스 main 반영 — 물의 방 1막 확대·물길 가독성, 화로방 힌트 마감 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.6/README.md) |
+| v1.5 | `deploy/web-demo-v1.5` | 이전 | 드로우콜 최적화(GPU 인스턴싱·정적 배칭), 물 시네마틱 웹 경로 수정 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.5/README.md) |
 | v1.4 | `deploy/web-demo-v1.4` | 이전 | 웹 전용 렌더 부하 조정 — MSAA 끔, 그림자 맵 1024, 렌더 스케일 0.8 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.4/README.md) |
 | v1.3 | `deploy/web-demo-v1.3` | 이전 | 소스 main 반영 — 물의 방 XR 조작 복구·효과음 연결, 봉인 문 표현 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.3/README.md) |
 | v1.2 | `deploy/web-demo-v1.2` | 이전 | 시네마틱 배속 수정, 브라우저 캐싱(재접속 시 다시 받지 않음), 시작 게이트 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.2/README.md) |
 | v1.1 | `deploy/web-demo-v1.1` | 이전 | 데스크톱 보행 복구(`Shift`+`IJKL` 이동, `IJKL` 시야 회전), 조작키 문서 동봉 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.1/README.md) |
 | v1.0 | `deploy/web-demo-v1.0` | 이전 | 최초 배포. 네 방 전체 플레이, 검수용 단축키, 로딩 로그, 전체화면, 데이터 5조각 분할 | [README](https://github.com/elementa-seed-works/elementa-demo/blob/deploy/web-demo-v1.0/README.md) |
+
+### v1.6
+
+소스 저장소 `main`의 최신 수정을 반영했다. 웹 데모 쪽 변경은 없다.
+
+- **물의 방 1막 확대** — 격자를 키우고 계단·입구 쪽으로 당겼다. 2층 난간을 낮춰 물길이 눈에 들어온다
+- **흐르는 물을 밝게** — 2층에서도 물길이 읽히게
+- **화로방 2차 마감** — 힌트·진단형 힌트, 투입 표식, 정령 카메라
+- **웹 데모 조작 충돌·시네마틱 누락 수정**, 수로·조작부 가독성
 
 ### v1.5
 
