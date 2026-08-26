@@ -1,0 +1,7 @@
+{
+  "version": "v1.7",
+  "branch": "deploy/web-demo-v1.7",
+  "sourceCommit": "7c5b3be9d50e32aea817ec9537c0f99ac55f272c",
+  "sourceBranch": "hotfix/bug-fix-1",
+  "notes": "4차 QA 1차 수정: 컨트롤러 조작 XRI 기본 복귀, 씬 진입 시야 정렬, 불의 방 종료 흐름, 입장 안내 통일, 웹 프롤로그 배속·튜토리얼 스킵 링 제거"
+}
