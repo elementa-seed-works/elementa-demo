@@ -1,0 +1,17 @@
+{
+  "apkFile": "Elementa.apk",
+  "parts": [
+    "Elementa.apk.part0",
+    "Elementa.apk.part1",
+    "Elementa.apk.part2",
+    "Elementa.apk.part3",
+    "Elementa.apk.part4",
+    "Elementa.apk.part5",
+    "Elementa.apk.part6",
+    "Elementa.apk.part7",
+    "Elementa.apk.part8",
+    "Elementa.apk.part9"
+  ],
+  "totalSize": 933904038,
+  "sha256": "3ff1dd7f765228bfba1ea0fe5623d6b8e2f53f4a540fd2a62fce670640132b75"
+}
